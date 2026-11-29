@@ -1,0 +1,3 @@
+protocol,exhaustiveness,replicates,pocket_success_rate_pct,vina_mode1_le_2A_pct,consensus_top1_le_2A_pct,pocket_kcal_mean,pocket_kcal_sd,pocket_rmsd_mean_A,pocket_rmsd_sd_A,consensus_rmsd_mean_A,runtime_mean_s
+targeted,8,5,100.0,0.0,100.0,-7.672,0.145,1.119,0.333,1.119,51.79
+blind,24,5,20.0,0.0,0.0,-8.039,0.33,9.59,1.837,35.346,162.18

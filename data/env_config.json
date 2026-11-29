@@ -1,0 +1,31 @@
+{
+  "environment": {
+    "in_colab": false,
+    "runtime": "Local",
+    "os": "Windows",
+    "arch": "amd64",
+    "python": "3.14.8",
+    "cpu_count": 16
+  },
+  "paths": {
+    "root": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC",
+    "scripts": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\scripts",
+    "figures": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\figures",
+    "tests": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\tests",
+    "data": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\data",
+    "bin_vina": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\bin_vina"
+  },
+  "versions": {
+    "vina_bin": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\bin_vina\\vina.exe",
+    "vina_version": "AutoDock Vina v1.2.7",
+    "rdkit": "2026.09.2",
+    "meeko": "0.8.0",
+    "gemmi": "0.7.5",
+    "biopython": "1.88",
+    "scikit_learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pytorch": "2.15.0+cpu",
+    "dl_device": "cpu",
+    "gpu_name": "N/A (CPU Mode)"
+  }
+}

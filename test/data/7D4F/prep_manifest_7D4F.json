@@ -1,0 +1,387 @@
+{
+  "pdb_id": "7D4F",
+  "workspace_dir": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F",
+  "all_pdb_chains": [
+    "B",
+    "C",
+    "G",
+    "A"
+  ],
+  "primary_chain": "A",
+  "other_chains": [
+    "B",
+    "C",
+    "G"
+  ],
+  "native_ligand": {
+    "resname": "H3U",
+    "chain": "A",
+    "resseq": 1003,
+    "heavy_atoms": 42,
+    "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\native_ligand_7D4F_H3U_primary.pdb",
+    "pdbqt": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\native_ligand_7D4F_H3U_primary.pdbqt",
+    "ideal_sdf": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\H3U_ideal.sdf",
+    "ligand_center": [
+      118.036,
+      133.988,
+      143.918
+    ],
+    "targeted_box": [
+      21.0,
+      27.2,
+      20.1
+    ],
+    "crystal_copies": [
+      {
+        "id": "H3U_A_1003",
+        "chain": "A",
+        "resseq": 1003,
+        "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\copy_1_H3U_A_1003.pdb",
+        "pdbqt": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\copy_1_H3U_A_1003.pdbqt",
+        "center": [
+          118.036,
+          133.988,
+          143.918
+        ]
+      },
+      {
+        "id": "H3U_A_1004",
+        "chain": "A",
+        "resseq": 1004,
+        "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\copy_2_H3U_A_1004.pdb",
+        "pdbqt": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\native_ligand\\copy_2_H3U_A_1004.pdbqt",
+        "center": [
+          130.158,
+          124.081,
+          150.065
+        ]
+      }
+    ]
+  },
+  "protein_configurations": {
+    "chain_A_only": {
+      "label": "A",
+      "type": "primary_chain_only",
+      "chains": [
+        "A"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chain_A_only.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chain_A_only_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chain_A_only_gasteiger.pdbqt",
+      "protein_center": [
+        137.31,
+        137.078,
+        132.021
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        100.8
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        90.8
+      ],
+      "charge_audit": {
+        "total_atoms": 8913,
+        "polar_hd_atoms": 1650,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -159.523,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -5.453
+      }
+    },
+    "chains_A_B": {
+      "label": "A+B",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "B"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_gasteiger.pdbqt",
+      "protein_center": [
+        138.446,
+        139.088,
+        135.117
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        104.7
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        94.7
+      ],
+      "charge_audit": {
+        "total_atoms": 9993,
+        "polar_hd_atoms": 1848,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -183.25,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -7.037
+      }
+    },
+    "chains_A_C": {
+      "label": "A+C",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "C"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C_gasteiger.pdbqt",
+      "protein_center": [
+        137.73,
+        136.029,
+        134.295
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        114.6
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        104.6
+      ],
+      "charge_audit": {
+        "total_atoms": 9509,
+        "polar_hd_atoms": 1761,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -172.601,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -5.846
+      }
+    },
+    "chains_A_G": {
+      "label": "A+G",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "G"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_G.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_G_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_G_gasteiger.pdbqt",
+      "protein_center": [
+        139.265,
+        134.807,
+        137.14
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        131.1
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        121.1
+      ],
+      "charge_audit": {
+        "total_atoms": 9912,
+        "polar_hd_atoms": 1829,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -183.669,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -9.006
+      }
+    },
+    "chains_A_B_C": {
+      "label": "A+B+C",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "B",
+        "C"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C_gasteiger.pdbqt",
+      "protein_center": [
+        138.759,
+        138.033,
+        136.985
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        114.6
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        104.6
+      ],
+      "charge_audit": {
+        "total_atoms": 10589,
+        "polar_hd_atoms": 1959,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -196.328,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -7.43
+      }
+    },
+    "chains_A_B_G": {
+      "label": "A+B+G",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "B",
+        "G"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_G.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_G_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_G_gasteiger.pdbqt",
+      "protein_center": [
+        140.105,
+        136.856,
+        139.449
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        131.1
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        121.1
+      ],
+      "charge_audit": {
+        "total_atoms": 10992,
+        "polar_hd_atoms": 2027,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -207.396,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -10.59
+      }
+    },
+    "chains_A_C_G": {
+      "label": "A+C+G",
+      "type": "chain_combination",
+      "chains": [
+        "A",
+        "C",
+        "G"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C_G.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C_G_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_C_G_gasteiger.pdbqt",
+      "protein_center": [
+        139.535,
+        133.987,
+        138.907
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        131.1
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        121.1
+      ],
+      "charge_audit": {
+        "total_atoms": 10508,
+        "polar_hd_atoms": 1940,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -196.747,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -9.399
+      }
+    },
+    "chains_A_B_C_G": {
+      "label": "A+B+C+G",
+      "type": "full_complex",
+      "chains": [
+        "A",
+        "B",
+        "C",
+        "G"
+      ],
+      "pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C_G.pdb",
+      "pdbqt_kollman": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C_G_kollman.pdbqt",
+      "pdbqt_gasteiger": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_C_G_gasteiger.pdbqt",
+      "protein_center": [
+        140.306,
+        136.007,
+        140.933
+      ],
+      "blind_box": [
+        97.0,
+        90.9,
+        131.1
+      ],
+      "protein_dimensions_A": [
+        87.0,
+        80.9,
+        121.1
+      ],
+      "charge_audit": {
+        "total_atoms": 11588,
+        "polar_hd_atoms": 2138,
+        "kollman_charge_range": [
+          -0.821,
+          2.0
+        ],
+        "kollman_net_charge": -220.474,
+        "gasteiger_charge_range": [
+          -0.55,
+          2.0
+        ],
+        "gasteiger_net_charge": -10.983
+      }
+    }
+  }
+}

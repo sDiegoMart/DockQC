@@ -1,0 +1,58 @@
+{
+  "pdb_id": "7D4F",
+  "native_ligand": "H3U",
+  "targeted_docking": {
+    "status": "VALIDATED",
+    "chain_config": "chain_A_only",
+    "chains": [
+      "A"
+    ],
+    "receptor_pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chain_A_only.pdb",
+    "receptor_pdbqt": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chain_A_only_kollman.pdbqt",
+    "charge_model": "kollman",
+    "center_xyz": [
+      118.036,
+      133.988,
+      143.918
+    ],
+    "box_size_xyz": [
+      21.0,
+      27.2,
+      20.1
+    ],
+    "recommended_exhaustiveness": 8,
+    "scoring_function": "vina + MultiParadigmRescorer (AD4.2 + ML + PyTorch DL)",
+    "pocket_success_rate_pct": 100.0,
+    "vina_mode1_le_2A_pct": 0.0,
+    "consensus_top1_le_2A_pct": 100.0,
+    "mean_pocket_rmsd_A": 1.119,
+    "mean_affinity_kcal": -7.672
+  },
+  "blind_docking": {
+    "status": "REVIEW_REQUIRED",
+    "chain_config": "chains_A_B_G",
+    "chains": [
+      "A",
+      "B",
+      "G"
+    ],
+    "receptor_pdb": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_G.pdb",
+    "receptor_pdbqt": "C:\\Users\\Diego\\Documents\\projectos_github\\DockQC\\test\\data\\7D4F\\receptors\\receptor_7D4F_chains_A_B_G_kollman.pdbqt",
+    "charge_model": "kollman",
+    "center_xyz": [
+      140.105,
+      136.856,
+      139.449
+    ],
+    "box_size_xyz": [
+      97.0,
+      90.9,
+      131.1
+    ],
+    "recommended_exhaustiveness": 24,
+    "scoring_function": "vina + MultiParadigmRescorer (AD4.2 + ML + PyTorch DL)",
+    "pocket_success_rate_pct": 20.0,
+    "mean_pocket_rmsd_A": 9.59,
+    "mean_affinity_kcal": -8.039
+  }
+}

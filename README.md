@@ -4,7 +4,6 @@ Automated Python library for protein–ligand docking validation in **AutoDock V
 
 ## Repository Structure
 
-```text
 vina-docking-validator/
 ├── scripts/
 │   ├── __init__.py          # Public library interface
@@ -18,6 +17,7 @@ vina-docking-validator/
 ├── data/                    # Prepared structures, PDBQTs, CSV benchmarks, and JSON parameter manifests
 ├── requirements.txt         # Python package dependencies
 └── README.md                # Documentation
+
 
 # Quick Start
 1. Install Dependencies & AutoDock Vina Binary
